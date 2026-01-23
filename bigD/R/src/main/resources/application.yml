@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: R
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    name: user_q
+    password: 123456
